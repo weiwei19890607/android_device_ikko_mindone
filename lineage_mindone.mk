@@ -30,3 +30,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="MindOne-user 15 AP3A.240905.015.A2 1788600000 release-keys" \
     BuildFingerprint=iKKO/MindOne/MindOne:15/AP3A.240905.015.A2/1788600000:user/release-keys \
     DeviceProduct=mindone
+
+# MindOne CN customization layer (GApps, Fcitx5, China NTP/CaptivePortal/Timezone)
+$(call inherit-product-if-exists, vendor/mindone-cn/mindone_cn.mk)
