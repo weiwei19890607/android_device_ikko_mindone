@@ -213,6 +213,9 @@ include device/mediatek/sepolicy_vndr/SEPolicy.mk
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/public
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/system_ext/private
+ifneq ($(wildcard vendor/mindone-cn/sepolicy/private),)
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += vendor/mindone-cn/sepolicy/private
+endif
 
 BOOT_SECURITY_PATCH := 2026-09-05
 VENDOR_SECURITY_PATCH := 2026-03-05
